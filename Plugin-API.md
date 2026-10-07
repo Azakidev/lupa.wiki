@@ -20,7 +20,7 @@ NAME
 ```lua
 --- Whether the provider supports the sidebar or not
 --- It defaults to false, but if it is true, the appropriate functions should be present
-SUPPORT_SIDEBAR
+SUPPORTS_SIDEBAR
 ```
 
 ```lua
